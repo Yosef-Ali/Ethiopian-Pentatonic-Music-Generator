@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethiopian Pentatonic Music Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emerald: {
+                            500: '#009639',
+                        },
+                        amber: {
+                            500: '#FFDE00',
+                        },
+                        rose: {
+                            500: '#DA020E',
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-emerald-50 via-amber-50 to-rose-50 min-h-screen">
+    <div class="max-w-4xl mx-auto px-4 py-12">
+        <!-- Header -->
+        <header class="text-center mb-16">
+            <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-gradient-to-r from-emerald-500 to-emerald-600 mb-6">
+                <i class="fas fa-music text-3xl text-white"></i>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 via-amber-500 to-rose-600 mb-4">
+                Ethiopian Pentatonic Music Generator
+            </h1>
+            <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                Explore traditional Ethiopian musical scales and create unique melodic patterns with this interactive web application.
+            </p>
+        </header>
+
+        <!-- Features -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+            <div class="bg-white rounded-2xl shadow-lg p-6 border border-gray-100">
+                <div class="w-12 h-12 rounded-full bg-emerald-100 flex items-center justify-center mb-4">
+                    <i class="fas fa-sliders-h text-emerald-600"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Authentic Scales</h3>
+                <p class="text-gray-600">
+                    Experience five traditional Ethiopian pentatonic scales with accurate interval definitions.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg p-6 border border-gray-100">
+                <div class="w-12 h-12 rounded-full bg-amber-100 flex items-center justify-center mb-4">
+                    <i class="fas fa-magic text-amber-600"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Pattern Generation</h3>
+                <p class="text-gray-600">
+                    Generate melodic patterns algorithmically based on selected scales and parameters.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg p-6 border border-gray-100">
+                <div class="w-12 h-12 rounded-full bg-rose-100 flex items-center justify-center mb-4">
+                    <i class="fas fa-play-circle text-rose-600"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Real-time Playback</h3>
+                <p class="text-gray-600">
+                    Listen to generated patterns with high-quality audio synthesis using Tone.js.
+                </p>
+            </div>
+        </div>
+
+        <!-- Screenshots -->
+        <div class="bg-white rounded-2xl shadow-lg p-6 border border-gray-100 mb-16">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">Application Preview</h2>
+            <div class="bg-gray-200 border-2 border-dashed rounded-xl w-full h-96 flex items-center justify-center text-gray-500">
+                <i class="fas fa-desktop text-4xl mr-3"></i>
+                <span class="text-xl">Interactive Music Generator Interface</span>
+            </div>
+        </div>
+
+        <!-- Scales Overview -->
+        <div class="mb-16">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">Ethiopian Pentatonic Scales</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl shadow-md p-5 border border-gray-100">
+                    <h3 class="font-bold text-lg text-emerald-600 mb-2">Anchi Hoye (አንቺ ሆዬ)</h3>
+                    <p class="text-gray-600 text-sm mb-3">A haunting scale with close intervals, often used for melancholic melodies.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">C</span>
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">C#</span>
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">E</span>
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">F</span>
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">G#</span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-5 border border-gray-100">
+                    <h3 class="font-bold text-lg text-emerald-600 mb-2">Bati Minor (ባቲ)</h3>
+                    <p class="text-gray-600 text-sm mb-3">A soulful minor scale commonly used in Ethiopian folk music.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">C</span>
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">Eb</span>
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">F</span>
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">G</span>
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">Bb</span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-5 border border-gray-100">
+                    <h3 class="font-bold text-lg text-emerald-600 mb-2">Ambassel (አምባሰል)</h3>
+                    <p class="text-gray-600 text-sm mb-3">Traditional scale from the Gonder and Wollo regions.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">C</span>
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">Db</span>
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">F</span>
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">G</span>
+                        <span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded text-xs">Ab</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="text-center bg-gradient-to-r from-emerald-500 to-emerald-600 rounded-2xl shadow-lg p-8 mb-16">
+            <h2 class="text-2xl font-bold text-white mb-4">Ready to Explore Ethiopian Music?</h2>
+            <p class="text-emerald-100 mb-6 max-w-2xl mx-auto">
+                Experience the rich musical heritage of Ethiopia through interactive exploration of traditional pentatonic scales.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#" class="px-6 py-3 bg-white text-emerald-600 font-semibold rounded-lg shadow-md hover:bg-gray-100 transition-colors">
+                    <i class="fas fa-play mr-2"></i>Launch Generator
+                </a>
+                <a href="#" class="px-6 py-3 bg-emerald-700 text-white font-semibold rounded-lg shadow-md hover:bg-emerald-800 transition-colors">
+                    <i class="fas fa-book mr-2"></i>Learn More
+                </a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-600 pt-8 border-t border-gray-200">
+            <p>Ethiopian Pentatonic Music Generator • Celebrating the rich musical heritage of Ethiopia</p>
+            <div class="flex justify-center space-x-3 mt-4">
+                <div class="w-4 h-4 rounded-full bg-emerald-500"></div>
+                <div class="w-4 h-4 rounded-full bg-amber-500"></div>
+                <div class="w-4 h-4 rounded-full bg-rose-500"></div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,138 @@
+/* Ethiopian Music Generator Component Styles */
+
+/* Note visualization styles */
+.note-visualization {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 120px;
+  padding: 20px 0;
+  position: relative;
+}
+
+.note-pillar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 40px;
+}
+
+.note-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+}
+
+.note-label {
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.note-interval {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+/* Active note animation */
+.note-circle.active {
+  transform: scale(1.2);
+  box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.5);
+}
+
+/* Piano keyboard visualization */
+.piano-container {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f9fafb;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.piano-keys {
+  display: flex;
+  height: 100px;
+  position: relative;
+}
+
+.white-key {
+  width: 40px;
+  height: 100px;
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 0 0 6px 6px;
+  margin-right: -1px;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.white-key:hover {
+  background: #f3f4f6;
+}
+
+.white-key.active {
+  background: #fef3c7;
+  border-color: #fbbf24;
+  box-shadow: inset 0 0 8px rgba(251, 191, 36, 0.3);
+}
+
+.black-key {
+  width: 26px;
+  height: 65px;
+  background: #1f2937;
+  border-radius: 0 0 4px 4px;
+  margin: 0 -13px;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 8px;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.black-key:hover {
+  background: #111827;
+}
+
+.black-key.active {
+  background: #92400e;
+  box-shadow: inset 0 0 8px rgba(146, 64, 14, 0.5);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .note-pillar {
+    width: 30px;
+  }
+  
+  .note-circle {
+    width: 24px;
+    height: 24px;
+    font-size: 0.75rem;
+  }
+  
+  .white-key {
+    width: 30px;
+    height: 80px;
+  }
+  
+  .black-key {
+    width: 20px;
+    height: 50px;
+  }
+}

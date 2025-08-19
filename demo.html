@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethiopian Pentatonic Scales Demo</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, #009639 0%, #FFDE00 50%, #DA020E 100%);
+            color: white;
+            border-radius: 10px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .scale-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .scale-name {
+            font-size: 1.5rem;
+            color: #009639;
+            margin-top: 0;
+        }
+        .scale-description {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        .notes-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            height: 100px;
+            margin: 30px 0;
+            position: relative;
+        }
+        .note {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+        .note-circle {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #009639;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .note-name {
+            font-weight: bold;
+            text-align: center;
+        }
+        .interval {
+            font-size: 0.8rem;
+            color: #666;
+        }
+        .piano-container {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f0f0f0;
+            border-radius: 8px;
+        }
+        .piano-keys {
+            display: flex;
+            height: 100px;
+            position: relative;
+        }
+        .white-key {
+            width: 40px;
+            height: 100px;
+            background: white;
+            border: 1px solid #ccc;
+            border-radius: 0 0 5px 5px;
+            margin-right: -1px;
+            z-index: 1;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 5px;
+            font-size: 0.8rem;
+        }
+        .black-key {
+            width: 25px;
+            height: 60px;
+            background: #333;
+            border-radius: 0 0 3px 3px;
+            margin: 0 -12.5px;
+            z-index: 2;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 5px;
+            color: white;
+            font-size: 0.7rem;
+        }
+        .scale-note {
+            background: #FFDE00;
+            border-color: #DA020E;
+        }
+        .scale-note-black {
+            background: #DA020E;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ethiopian Pentatonic Scales</h1>
+        <div class="subtitle">A visual exploration of traditional Ethiopian musical modes</div>
+    </header>
+
+    <main>
+        <div class="scale-card">
+            <h2 class="scale-name">Anchi Hoye (አንቺ ሆዬ)</h2>
+            <p class="scale-description">A haunting scale with close intervals, often used for melancholic melodies</p>
+            <div class="notes-container">
+                <div class="note">
+                    <div class="note-circle">1</div>
+                    <div class="note-name">C</div>
+                    <div class="interval">Root</div>
+                </div>
+                <div class="note">
+                    <div class="note-circle">2</div>
+                    <div class="note-name">C#</div>
+                    <div class="interval">m2</div>
+                </div>
+                <div class="note">
+                    <div class="note-circle">3</div>
+                    <div class="note-name">E</div>
+                    <div class="interval">M3</div>
+                </div>
+                <div class="note">
+                    <div class="note-circle">4</div>
+                    <div class="note-name">F</div>
+                    <div class="interval">m2</div>
+                </div>
+                <div class="note">
+                    <div class="note-circle">5</div>
+                    <div class="note-name">G#</div>
+                    <div class="interval">m3</div>
+                </div>
+            </div>
+            <div class="piano-container">
+                <h3>In C Key:</h3>
+                <div class="piano-keys">
+                    <div class="white-key scale-note">C</div>
+                    <div class="black-key scale-note-black">C#</div>
+                    <div class="white-key">D</div>
+                    <div class="white-key scale-note">E</div>
+                    <div class="white-key scale-note">F</div>
+                    <div class="black-key">F#</div>
+                    <div class="white-key scale-note">G#</div>
+                    <div class="white-key">A</div>
+                    <div class="white-key">B</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scale-card">
+            <h2 class="scale-name">Bati Minor (ባቲ)</h2>
+            <p class="scale-description">A soulful minor scale commonly used in Ethiopian folk music</p>
+            <div class="notes-container">
+                <div class="note">
+                    <div class="note-circle">1</div>
+                    <div class="note-name">C</div>
+                    <div class="interval">Root</div>
+                </div>
+                <div class="note">
+                    <div class="note-circle">2</div>
+                    <div class="note-name">Eb</div>
+                    <div class="interval">m3</div>
+                </div>
+                <div class="note">
+                    <div class="note-circle">3</div>
+                    <div class="note-name">F</div>
+                    <div class="interval">P4</div>
+                </div>
+                <div class="note">
+                    <div class="note-circle">4</div>
+                    <div class="note-name">G</div>
+                    <div class="interval">P5</div>
+                </div>
+                <div class="note">
+                    <div class="note-circle">5</div>
+                    <div class="note-name">Bb</div>
+                    <div class="interval">m7</div>
+                </div>
+            </div>
+            <div class="piano-container">
+                <h3>In C Key:</h3>
+                <div class="piano-keys">
+                    <div class="white-key scale-note">C</div>
+                    <div class="black-key">C#</div>
+                    <div class="white-key">D</div>
+                    <div class="black-key scale-note-black">Eb</div>
+                    <div class="white-key scale-note">F</div>
+                    <div class="white-key scale-note">G</div>
+                    <div class="black-key">G#</div>
+                    <div class="white-key">A</div>
+                    <div class="black-key scale-note-black">Bb</div>
+                    <div class="white-key">B</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scale-card">
+            <h2 class="scale-name">Ambassel Type 1 (አምባሰል)</h2>
+            <p class="scale-description">Traditional scale from the Gonder and Wollo regions</p>
+            <div class="notes-container">
+                <div class="note">
+                    <div class="note-circle">1</div>
+                    <div class="note-name">C</div>
+                    <div class="interval">Root</div>
+                </div>
+                <div class="note">
+                    <div class="note-circle">2</div>
+                    <div class="note-name">Db</div>
+                    <div class="interval">m2</div>
+                </div>
+                <div class="note">
+                    <div class="note-circle">3</div>
+                    <div class="note-name">F</div>
+                    <div class="interval">P4</div>
+                </div>
+                <div class="note">
+                    <div class="note-circle">4</div>
+                    <div class="note-name">G</div>
+                    <div class="interval">P5</div>
+                </div>
+                <div class="note">
+                    <div class="note-circle">5</div>
+                    <div class="note-name">Ab</div>
+                    <div class="interval">m6</div>
+                </div>
+            </div>
+            <div class="piano-container">
+                <h3>In C Key:</h3>
+                <div class="piano-keys">
+                    <div class="white-key scale-note">C</div>
+                    <div class="black-key scale-note-black">Db</div>
+                    <div class="white-key">D</div>
+                    <div class="white-key">E</div>
+                    <div class="white-key scale-note">F</div>
+                    <div class="white-key scale-note">G</div>
+                    <div class="black-key">G#</div>
+                    <div class="white-key scale-note">Ab</div>
+                    <div class="white-key">A</div>
+                    <div class="white-key">B</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Ethiopian Pentatonic Music Generator - Celebrating the rich musical heritage of Ethiopia</p>
+    </footer>
+</body>
+</html>
